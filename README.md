@@ -4,13 +4,6 @@
 
 This is git action that executes NX commands
 
-## Inspiration
-
-Started with the great work from
-[https://github.com/MansaGroup/nrwl-nx-action](https://github.com/MansaGroup/nrwl-nx-action)
-and updated to support base/head commits, removed deprecated support for
-NX_RUN_GROUP, and added support for additional arguments
-
 ## Usage
 
 By default, the action will try to run the provided tasks only on the affected
